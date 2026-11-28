@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ur-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FBF7EE">
+<meta name="description" content="Motion Library: 100 chhoti, live harkatein, sab CSS aur canvas se bani hui, saaf aur sadgi wale andaz mein.">
+<meta property="og:title" content="Motion Library | Sohail Baig">
+<meta property="og:description" content="100 chhoti, live harkatein: shakalen, Islami jyamiti, charts, icons, 3D asar, reels aur awaz ki lehrein.">
+<meta property="og:type" content="website">
+<title>Motion Library | Sohail Baig</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="library.css">
+</head>
+<body>
+<a class="skip" href="#main">Mukhya content par jayein</a>
+
+<header class="site-head">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-text"><strong>Sohail Baig</strong><small>Motion Graphics</small></span>
+  </a>
+  <nav class="site-nav" aria-label="Safha ke hisse">
+    <a href="index.html#reel">Reel</a>
+    <a href="index.html#kinetic">Kinetic</a>
+    <a href="index.html#captions">Captions</a>
+    <a href="index.html#tools">Tools</a>
+    <a href="index.html#rabta">Rabta</a>
+    <a href="library.html" aria-current="page">Motion Library</a>
+  </nav>
+</header>
+
+<main id="main" class="lt-wrap">
+
+<section class="block lt-intro" aria-labelledby="lt-title">
+  <div class="center-head">
+    <p class="eyebrow">Motion Library</p>
+    <h1 id="lt-title">100 chhoti harkatein</h1>
+    <p>Har tile ka apna khayaal hai. Kisi tile par tap karke use bada dekh sakte hain.</p>
+  </div>
+</section>
+
+<section aria-label="Tiles ki chhaanti aur talash">
+  <div class="lt-tools">
+    <label class="lt-search">
+      <span>Label se dhoondhein</span>
+      <input id="lt-q" type="search" placeholder="Jaise: chaand, chart, reel" autocomplete="off">
+    </label>
+  </div>
+  <div class="lt-chips" id="lt-chips" role="group" aria-label="Category chunein"></div>
+  <p class="lt-count" id="lt-count" aria-live="polite"></p>
+  <p class="lt-empty" id="lt-empty" hidden>Is talash se koi tile nahi mili.</p>
+  <div class="lt-grid" id="lt-grid"></div>
+</section>
+
+<p class="lt-back"><a href="index.html">Wapas mukhya safha</a></p>
+
+</main>
+
+<dialog class="lt-dlg" id="lt-dlg" aria-labelledby="lt-big-name">
+  <div class="lt-dlg-in">
+    <div class="lt-dlg-head">
+      <div>
+        <h2 id="lt-big-name"></h2>
+        <p class="lt-cat" id="lt-big-cat"></p>
+      </div>
+      <button type="button" class="lt-close" id="lt-close">Band karein</button>
+    </div>
+    <div class="lt-stage lt-big" id="lt-big-stage"></div>
+  </div>
+</dialog>
+
+<footer class="site-foot">
+  <p>Sohail Baig · Motion Graphics</p>
+  <p class="small">Ye page static hai: koi form, login ya upload nahi.</p>
+</footer>
+
+<script src="library-helpers.js"></script>
+<script src="library-tiles-a.js"></script>
+<script src="library-tiles-b.js"></script>
+<script src="library-tiles-c.js"></script>
+<script src="library-tiles-d.js"></script>
+<script src="library.js"></script>
+</body>
+</html>
